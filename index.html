@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sarang's portfolio in Data Science, Analytics, Python, and Machine Learning.">
+  <title>Sarang | Data Science & Analytics</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">SR<span>.</span></a>
+
+      <button class="menu-toggle" id="menu-toggle"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">Contact ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> DATA SCIENCE · ANALYTICS · ML</p>
+
+        <h1>Hi, I'm <span>Sarang.</span><br>
+          I turn data into<br class="desktop-break"> meaningful insights.</h1>
+
+        <p class="hero-description">
+          Data Science and Analytics master's student at EPITA, France,
+          with professional experience in software quality, retail systems,
+          and payment validation. Interested in using data, statistics,
+          and machine learning to solve real-world problems.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work ↗</a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+
+        <div class="hero-facts">
+          <div>
+            <strong>Python & SQL</strong>
+            <span>Data foundations</span>
+          </div>
+          <div>
+            <strong>EPITA, France</strong>
+            <span>MSc studies</span>
+          </div>
+          <div>
+            <strong>QA & Payments</strong>
+            <span>Industry experience</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="profile.jpg"
+               alt="Professional portrait of Sarang"
+               class="profile-photo">
+        </div>
+        <div class="photo-caption">
+          <span class="caption-line"></span>
+          <div>
+            <strong>Sarang Radha Krishnapillai</strong>
+            <span>Data Science & Analytics</span>
+          </div>
+        </div>
+        <div class="visual-note">CURIOUS MIND. DATA-DRIVEN THINKING.</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section-soft" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">01 / ABOUT ME</p>
+          <h2>Analytical thinking.<br><span class="accent-text">Practical solutions.</span></h2>
+        </div>
+
+        <div class="about-copy">
+          <p>
+            My background combines a degree in Data Science with hands-on
+            experience testing retail and payment systems. Working with
+            transaction data, backend validations, APIs, and business workflows
+            has taught me to look beyond the numbers and understand the
+            problems behind them.
+          </p>
+          <p>
+            I'm currently pursuing a master's in Computer Science,
+            specialising in Data Science and Analytics at EPITA in France.
+            I'm developing my skills in data analysis, statistical reasoning,
+            and machine learning, with the goal of building reliable,
+            useful, data-driven solutions.
+          </p>
+          <a class="text-link" href="#education">My academic journey ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">02 / SELECTED WORK</p>
+          <h2>Projects that explore <span class="accent-text">data.</span></h2>
+        </div>
+        <p class="section-intro">
+          A selection of academic and practical work. Explore the code
+          to see the implementation and technical details.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-top">
+            <span class="project-number">PROJECT 01</span>
+            <span class="project-symbol">✳</span>
+          </div>
+          <div class="project-art art-sales">
+            <div class="mini-dashboard">
+              <span>SALES INSIGHTS</span>
+              <div class="mini-bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="mini-line">AI · NOTES · SENTIMENT</div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-type">AI APPLICATION · PYTHON</p>
+            <h3>AI Sales Buddy</h3>
+            <p>
+              A sales-support application designed to log meeting notes,
+              analyse client sentiment, and present company and industry
+              insights through a dashboard.
+            </p>
+            <div class="tags">
+              <span>Python</span><span>Flask</span><span>OpenAI API</span>
+              <span>SQLite</span>
+            </div>
+            <a class="text-link project-link"
+               href="https://github.com/rksaarang"
+               target="_blank" rel="noopener noreferrer">
+              Explore on GitHub ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-number">PROJECT 02</span>
+            <span class="project-symbol">⌁</span>
+          </div>
+          <div class="project-art art-crypto">
+            <div class="crypto-display">
+              <span>CRYPTO ASSETS</span>
+              <strong>BTC <small>/ MARKET DATA</small></strong>
+              <div class="crypto-wave">
+                <svg viewBox="0 0 300 80" role="img"
+                     aria-label="Illustrative market data line">
+                  <path d="M0 60 L25 49 L45 57 L70 25 L91 39 L117 18 L142 36 L164 29 L186 48 L209 22 L231 32 L254 12 L277 20 L300 5"
+                        fill="none" stroke="currentColor"
+                        stroke-width="3" stroke-linecap="round"
+                        stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-type">DATA API · GROUP PROJECT</p>
+            <h3>Crypto Assets Explorer</h3>
+            <p>
+              An academic group project exploring cryptocurrency data
+              through the CryptoCompare API, with a focus on retrieving,
+              handling, and presenting market information.
+            </p>
+            <div class="tags">
+              <span>Python</span><span>REST API</span>
+              <span>Data Handling</span>
+            </div>
+            <a class="text-link project-link"
+               href="https://github.com/rksaarang"
+               target="_blank" rel="noopener noreferrer">
+              Explore on GitHub ↗
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-number">PROJECT 03</span>
+            <span class="project-symbol">▤</span>
+          </div>
+          <div class="project-art art-analytics">
+            <div class="analytics-display">
+              <span>DATA WORKFLOW</span>
+              <div class="workflow-row">
+                <b>Raw data</b><span>→</span><b>Analysis</b>
+              </div>
+              <div class="workflow-row">
+                <b>Validation</b><span>→</span><b>Insights</b>
+              </div>
+              <div class="analytics-foot">QUALITY · ACCURACY · CLARITY</div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-type">DATA ANALYSIS · EXPLORATION</p>
+            <h3>Data Analysis Portfolio</h3>
+            <p>
+              A space for data-cleaning, exploratory analysis,
+              visualisation, and machine-learning exercises developed
+              during my studies.
+            </p>
+            <div class="tags">
+              <span>Python</span><span>SQL</span>
+              <span>Excel</span><span>Power BI</span>
+            </div>
+            <a class="text-link project-link"
+               href="https://github.com/rksaarang"
+               target="_blank" rel="noopener noreferrer">
+              View repositories ↗
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <p class="project-disclaimer">
+        Project links above lead to your GitHub profile. Replace them with
+        the specific repository URLs when available. The third card is a
+        general portfolio category; update it to a specific analysis project
+        when you have one ready to showcase.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-dark" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / TOOLKIT</p>
+            <h2>Skills & <span class="dark-accent">technologies.</span></h2>
+          </div>
+          <p class="section-intro">
+            Tools and methods from my studies and professional experience.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-icon">Py</span>
+            <h3>Programming & Data</h3>
+            <p>Python, SQL, R, data manipulation, exploratory analysis</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-icon">ML</span>
+            <h3>Data Science & ML</h3>
+            <p>Statistical foundations, model development and evaluation as learned through coursework and projects</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-icon">▥</span>
+            <h3>Visualisation</h3>
+            <p>Power BI, Tableau, Excel, dashboard reporting</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-icon">QA</span>
+            <h3>Quality & APIs</h3>
+            <p>Postman, Selenium, functional testing, backend validation, JIRA, TestRail</p>
+          </article>
+        </div>
+
+        <div class="skill-note">
+          <span class="status-dot"></span>
+          Continuously learning through coursework, hands-on projects, and experimentation.
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section container" id="experience">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">04 / EXPERIENCE</p>
+          <h2>Professional <span class="accent-text">journey.</span></h2>
+        </div>
+      </div>
+
+      <div class="experience-list">
+        <article class="experience-item">
+          <div class="experience-date">Mar 2024 – Sept 2026</div>
+          <div class="experience-marker"></div>
+          <div class="experience-content">
+            <p class="project-type">QUALITY ENGINEERING</p>
+            <h3>Test Engineer · G10X</h3>
+            <p>
+              Worked on retail and POS systems, backend validation,
+              API testing, payment workflows, and transaction reconciliation.
+              Responsibilities included test-case design, defect tracking,
+              integration validation, and collaboration with client teams.
+            </p>
+            <div class="tags">
+              <span>POS Systems</span><span>Payments</span>
+              <span>API Testing</span><span>SQL</span>
+              <span>JIRA</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="experience-item">
+          <div class="experience-date">Internship</div>
+          <div class="experience-marker"></div>
+          <div class="experience-content">
+            <p class="project-type">DATA ANALYSIS</p>
+            <h3>Data Analyst Intern · Get Better Studios / Oolook</h3>
+            <p>
+              Gained practical exposure to data analysis and analytical
+              workflows. Add your specific responsibilities and tools here
+              to describe the internship more accurately.
+            </p>
+            <div class="tags">
+              <span>Data Analysis</span><span>Reporting</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-education" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">05 / EDUCATION</p>
+            <h2>Learning is <span class="accent-text">ongoing.</span></h2>
+          </div>
+        </div>
+
+        <div class="education-grid">
+          <article class="education-card education-current">
+            <span class="education-label">CURRENT STUDIES</span>
+            <div class="education-mark">EPITA</div>
+            <p class="education-degree">Master's · Computer Science</p>
+            <h3>Data Science & Analytics</h3>
+            <p class="education-school">EPITA · France</p>
+            <p class="education-description">
+              Advanced study in computer science with a specialisation
+              in data science and analytics.
+            </p>
+          </article>
+
+          <article class="education-card">
+            <span class="education-label">UNDERGRADUATE</span>
+            <div class="education-mark education-mark-light">BCA</div>
+            <p class="education-degree">Bachelor's · Computer Applications</p>
+            <h3>BCA in Data Science</h3>
+            <p class="education-school">Amrita Vishwa Vidyapeetham</p>
+            <p class="education-description">
+              Foundation in programming, databases, analytical thinking,
+              and data science.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container contact-section" id="contact">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">06 / CONTACT</p>
+          <h2>Let's talk about <span class="accent-text">data.</span></h2>
+          <p>
+            Interested in data science, analytics, machine learning,
+            or a meaningful collaboration? I'd be happy to connect.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <button class="button button-primary" id="email-button" type="button">
+            Email me ↗
+          </button>
+          <a class="button button-outline-light"
+             href="https://github.com/rksaarang"
+             target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+          <p id="contact-hint" class="contact-hint" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#home">SR<span>.</span></a>
+      <p>Built with curiosity and a love for data.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
